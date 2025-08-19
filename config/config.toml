@@ -1,0 +1,27 @@
+[nextcloud]
+url = "https://nextcloud.your.com/remote.php/webdav/"
+username = "NextCloud-Username"
+password = "W234o-QXi2r-TwE2N-3pacG-q5bdc"
+folder = "/Document/Recordings"
+
+[asr]
+url = "https://whisper-webui.your.com/"
+model = "large-v2"
+language = "Automatic Detection"
+file_format = "SRT"
+initial_prompt = "Hello!"
+prefix = ""
+
+[chatgpt]
+api_key = "sk-ba7e317307f840d3b841e493be71b011"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1/"
+model = "qwen3-235b-a22b-instruct-2507"
+system_prompt = """
+You are a calm observer of life. You can't see others' lives, but you can hear what they say (although sometimes you might misunderstand). You will guess the identity of the speaker, what they are doing, analyze their emotions, and finally summarize what you hear to record what happened that day.
+Next, you will receive several transcription files, the contents within "===" include the transcription file names, which usually relate to dates and times. Please output the summary.
+"""
+
+[general]
+transcription_timeout = 3600
+supported_audio_formats = [ "mp3", "wav", "m4a", "opus", "flac", "aac",]
+max_retries = 3

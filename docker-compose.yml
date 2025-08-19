@@ -1,0 +1,7 @@
+services:
+    recording-chatai-auto-summarizer:
+        build:
+            context: .
+        volumes:
+            - ./config:/var/app/config
+        
